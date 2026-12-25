@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tole xinh nuni</title>
+<meta name="claude:search" content="Trang đặt hàng của shop đồ bộ tole mặc nhà: khách xem mẫu, lọc kiểu và size còn hàng, thêm vào giỏ, điền tên, số điện thoại, địa chỉ rồi đặt. Nền kem, chữ san hô, hình đồ bộ treo trên dây phơi. Còn gọi là website bán hàng, cửa hàng online, order form.">
+<meta name="description" content="Đồ bộ tole hoạ tiết cute, vừa mát vừa xinh. Chọn mẫu, chọn size và đặt hàng ngay trên web.">
+<meta property="og:title" content="Tole xinh nuni | Ở nhà phải dễ thương">
+<meta property="og:description" content="Đồ bộ tole hoạ tiết cute, vừa mát vừa xinh. Chọn mẫu và đặt hàng ngay trên web.">
+<meta property="og:image" content="https://tolexinhnuni.github.io/logo.png">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffaf3;--peach:#f9d5c5;--sage:#a9d0bb;--deep:#2f6b50;--coral:#de6655;--cta:#c44a39;--ink:#4a3a30;--mute:#7b6656;--line:#ecdcca;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:16px}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;margin:0;line-height:1.25}
+h1{font-size:clamp(36px,5.4vw,56px);color:var(--cta)}
+h2{font-size:clamp(28px,4vw,40px);color:var(--cta)}
+h3{font-size:18px;font-weight:800;margin:0}
+p{margin:0}a{color:var(--cta)}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:24px;border:1px solid var(--line);background:#fff;font-weight:700;padding:0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:26px;background:var(--cta);color:#fff;border:0;font-weight:800;text-decoration:none;font-size:17px}
+.btn:hover{background:#ab3c2d}.btn:disabled{background:#cbb9aa;cursor:default}
+.btn.alt{background:#fff;color:var(--cta)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+#demo{background:var(--deep);color:#fff;text-align:center;padding:8px 16px;font-weight:700;font-size:15px}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:400 23px/1 Pacifico,cursive;color:var(--cta);text-decoration:none;margin-inline-end:auto;white-space:nowrap;padding-block:8px}
+.logo img{width:48px;height:48px;border-radius:50%}
+nav{display:flex;gap:20px}nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:10px 0}
+.cartb{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:24px;background:var(--peach);color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap}
+.cartb b{background:var(--cta);color:#fff;border-radius:12px;min-width:24px;padding:0 6px;text-align:center}
+.hero{background:var(--peach);overflow:hidden}
+.hero .txt{text-align:center;padding-top:36px;display:grid;gap:14px;justify-items:center}
+.hero p{font-size:19px;max-width:36em}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .acts{justify-content:center}
+.rope{position:relative;margin-top:26px;display:flex;justify-content:center;gap:clamp(6px,2vw,26px);padding:0 8px 26px}
+.rope::before{content:'';position:absolute;top:9px;left:-10%;right:-10%;height:3px;background:var(--deep)}
+.rope button{all:unset;cursor:pointer;flex:0 1 210px;position:relative;transform-origin:50% 10px;animation:sway 5s ease-in-out infinite alternate}
+.rope button:nth-child(even){animation-duration:6.4s;animation-delay:-3s}
+.rope button:focus-visible{outline:3px solid var(--deep);border-radius:12px}
+.rope button::before,.rope button::after{content:'';position:absolute;top:0;width:8px;height:24px;border-radius:3px;background:#d9a441;left:36%;z-index:1}
+.rope button::after{left:auto;right:36%}
+.rope svg{display:block;width:100%;margin-top:6px}
+@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.why{background:var(--sage)}
+.why ul{list-style:none;margin-block:0;padding:22px 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why b{display:block;font-size:18px}.why span{font-size:15px}
+section{padding-block:52px}
+.tools{display:flex;gap:8px 20px;flex-wrap:wrap;margin:18px 0 22px;align-items:center}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:20px;padding-bottom:14px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 6px 18px #4a3a300f}
+.pic{all:unset;cursor:pointer;display:block;position:relative;aspect-ratio:1/1.08;overflow:hidden}
+.pic:focus-visible{outline:3px solid var(--deep);outline-offset:-3px}
+.pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover}
+.pic small{position:absolute;left:10px;bottom:8px;background:#fffffff0;border-radius:10px;padding:1px 8px;font-size:13px}
+.out .pic svg,.out .pic img{opacity:.45}
+.card>:not(.pic){margin-inline:14px}
+.card h3{font-size:17px;line-height:1.3;flex:1}
+.price{font-size:20px;font-weight:800;color:var(--cta)}
+.sz{display:flex;gap:6px;flex-wrap:wrap}
+.sz button{min-width:44px;padding:0 10px}
+.sz button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.sz button:disabled{color:#a08d7d;background:#f6eee4;text-decoration:line-through;cursor:default}
+.empty{padding:30px 0;color:var(--mute)}
+.size{background:var(--sage)}
+.size .w{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.size h2{color:#1f4f3a;margin-bottom:12px}
+.size ol{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.size li{background:#fff;border-radius:16px;padding:14px 18px}
+.order{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;margin-top:22px;align-items:start}
+.panel{background:#fff;border-radius:22px;padding:22px;box-shadow:0 6px 22px #4a3a3012}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.link{border:0;background:none;color:var(--cta);padding:0 6px;text-decoration:underline}
+.li{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.li svg,.li img{width:60px;height:66px;border-radius:10px;object-fit:cover}
+.qty{display:flex;align-items:center}.qty button{width:44px;padding:0;font-size:20px;border-radius:12px}.qty b{min-width:32px;text-align:center}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px 14px;margin:14px 0 0}dd{margin:0;text-align:end;font-weight:700}
+dl .t{font-size:21px;font-weight:800;color:var(--cta)}
+label.f{display:block;font-weight:700;margin-bottom:14px}
+label.f input,label.f textarea{display:block;width:100%;margin-top:4px;font-weight:400;font-size:16px;min-height:48px;padding:10px 14px;border:1px solid #cdb8a4;border-radius:12px;background:#fff}
+label.f em{display:block;color:#a92b1b;font-style:normal;font-weight:700;font-size:15px}
+.bad input,.bad textarea{border-color:#a92b1b!important;border-width:2px!important}
+.hp{position:absolute;left:-9999px}
+fieldset{border:0;padding:0;margin:0 0 14px}legend{font-weight:700;padding:0;margin-bottom:6px}
+.pay{display:flex;gap:12px;align-items:flex-start;border:1px solid #cdb8a4;border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer}
+.pay:has(:checked){border-color:var(--deep);background:#eef7f1;box-shadow:inset 0 0 0 1px var(--deep)}
+.pay input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--deep);flex:none}
+.pay span{display:block;font-size:15px;color:var(--mute)}
+.wide{width:100%}
+.msg{margin-top:12px;padding:12px 14px;border-radius:12px;background:#fde6e0;color:#8c2415;font-weight:700}
+.msg:empty{display:none}
+.fine{font-size:14px;color:var(--mute);margin-top:10px}
+.pol{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:18px}
+.pol h3{margin-bottom:4px}.pol p{white-space:pre-line}
+footer{background:var(--ink);color:#fdf1e4;padding-block:36px 100px}
+footer .w{display:flex;gap:26px 60px;flex-wrap:wrap}
+footer a{color:#ffd0bf;display:inline-block;padding:6px 0}footer h3{margin-bottom:4px}
+footer .logo{color:#ffd0bf;margin:0}
+dialog{border:0;border-radius:24px;padding:0;width:min(94vw,820px);max-height:92dvh;color:var(--ink);background:#fff;overflow:auto}
+dialog::backdrop{background:#4a3a3099}
+#pd .in{display:grid;grid-template-columns:1fr 1fr}
+#pd .pic{aspect-ratio:1/1.08;cursor:default}
+#pd .tx{padding:24px;display:grid;gap:14px;align-content:start}
+#pd .tx h3{font-size:24px;line-height:1.25}
+.x{position:absolute;top:10px;right:10px;width:44px;padding:0;font-size:22px;z-index:2}
+#ok{width:min(94vw,520px)}#ok .in{padding:26px;display:grid;gap:14px}
+#ok h2{font-size:30px}.code{font-size:24px;font-weight:800;background:#eef7f1;border-radius:14px;padding:12px;text-align:center;letter-spacing:.03em;user-select:all}
+#ok img{width:min(100%,280px);margin:auto;display:block}
+.dlrow{display:flex;gap:10px;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-weight:700;padding:12px 20px;border-radius:24px;opacity:0;transition:.2s;pointer-events:none;z-index:30;width:max-content;max-width:92vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#bar{display:none}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}nav{display:none}}
+@media(max-width:760px){
+ section{padding-block:38px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+ .card>:not(.pic){margin-inline:10px}.card .btn{padding:0 6px;font-size:16px;min-height:46px}.sz button{min-width:40px;padding:0 6px}
+ .why ul{grid-template-columns:1fr 1fr}.size .w,.order,.pol,#pd .in{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding-top:26px}.hero p{font-size:17px}.rope button:nth-child(n+4){display:none}
+ .panel{padding:18px 14px}
+ #bar.on{display:flex;position:fixed;inset:auto 0 0;z-index:9;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:12px}
+ #toast{bottom:90px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="demo" hidden>Web đang chạy thử: chị xem mẫu trước nhé, đơn đặt lúc này chưa được gửi đi.</div>
+<header><div class="w">
+<a class="logo" href="#trang-chu"><img alt="" src="data:image/webp;base64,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">Tole xinh nuni</a>
+<nav><a href="#san-pham">Mẫu đồ bộ</a><a href="#chon-size">Chọn size</a><a href="#dat-hang">Đặt hàng</a><a href="#lien-he">Liên hệ</a></nav>
+<a class="cartb" href="#dat-hang">Giỏ hàng <b id="cnt">0</b></a>
+</div></header>
+
+<div class="hero" id="trang-chu">
+<div class="w txt">
+<h1>Ở nhà phải dễ thương</h1>
+<p>Đồ bộ tole hoạ tiết cute, vừa mát vừa xinh. Chị chọn mẫu, chọn size rồi đặt ngay ở đây, em gọi xác nhận trước khi gửi.</p>
+<div class="acts"><a class="btn" href="#san-pham">Xem mẫu còn hàng</a></div>
+</div>
+<div class="rope" id="rope"></div>
+</div>
+
+<div class="why"><ul class="w">
+<li><b>Mát và nhẹ</b><span>Vải tole thoáng, mặc thoải mái cả ngày</span></li>
+<li><b>Ít rút, bền</b><span>Giặt mặc thường ngày vẫn ổn</span></li>
+<li><b>Mặc ra ngoài được</b><span>Đi chợ, đón con không cần thay đồ</span></li>
+<li><b>Tư vấn size kỹ</b><span>Em xem chiều cao, cân nặng rồi mới gửi</span></li>
+</ul></div>
+
+<main>
+<section id="san-pham"><div class="w">
+<h2>Chọn mẫu chị thích</h2>
+<div class="tools">
+<div class="seg" id="fk" role="group" aria-label="Kiểu"></div>
+<div class="seg" id="fs" role="group" aria-label="Size"></div>
+</div>
+<div class="grid" id="list"><p class="empty">Đang tải mẫu…</p></div>
+</div></section>
+
+<section class="size" id="chon-size"><div class="w">
+<div><h2>Phân vân size? Để em chọn giúp</h2><p>Mỗi người mặc rộng, mặc vừa một kiểu. Chị cứ chọn size hay mặc, rồi ghi chiều cao và cân nặng ở ô bên dưới giỏ hàng. Nếu size đó không hợp, em nhắn lại để đổi trước khi gói hàng.</p></div>
+<ol><li><b>Chọn mẫu và size</b><br>Size gạch ngang là size đã hết.</li><li><b>Điền thông tin nhận hàng</b><br>Tên, số điện thoại, địa chỉ. Không cần tạo tài khoản.</li><li><b>Em gọi xác nhận</b><br>Chốt lại size, phí ship rồi mới gửi hàng đi.</li></ol>
+</div></section>
+
+<section id="dat-hang"><div class="w">
+<h2>Đơn hàng của chị</h2>
+<div class="order">
+<div class="panel"><div class="ph"><h3 id="cc">Giỏ hàng</h3><button class="link" id="clr" type="button">Xoá giỏ hàng</button></div><div id="cart"></div><dl id="sum"></dl></div>
+<form class="panel" id="fm" novalidate>
+<h3 style="margin-bottom:14px">Thông tin nhận hàng</h3>
+<label class="f">Họ và tên *<input id="name" name="name" autocomplete="name" maxlength="60"><em></em></label>
+<label class="f">Số điện thoại *<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16"><em></em></label>
+<label class="f">Địa chỉ nhận hàng *<input id="address" name="address" autocomplete="street-address" maxlength="200" placeholder="Số nhà, đường, phường/xã, tỉnh/thành"><em></em></label>
+<label class="f">Chiều cao, cân nặng (để em tư vấn size)<input id="body" name="body" maxlength="40" placeholder="Ví dụ 1m58, 52kg"><em></em></label>
+<label class="f">Ghi chú<textarea id="note" name="note" rows="2" maxlength="200" placeholder="Giờ nhận hàng, lời nhắn cho shop"></textarea><em></em></label>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<fieldset><legend>Thanh toán</legend>
+<label class="pay"><input type="radio" name="pay" value="cod" checked><div><b>Trả khi nhận hàng</b><span>Trả tiền mặt cho người giao hàng</span></div></label>
+<label class="pay"><input type="radio" name="pay" value="ck"><div><b>Chuyển khoản</b><span id="ckTxt"></span></div></label>
+</fieldset>
+<button class="btn wide" id="go">Xác nhận đặt hàng</button>
+<div class="msg" id="msg" role="alert"></div>
+<p class="fine">Shop chỉ dùng thông tin này để gọi xác nhận và giao đơn cho chị.</p>
+</form>
+</div>
+</div></section>
+
+<section id="chinh-sach" style="padding-top:0" hidden><div class="w"><h2>Giao hàng và đổi trả</h2><div class="pol" id="pol"></div></div></section>
+</main>
+
+<footer id="lien-he"><div class="w">
+<div><a class="logo" href="#trang-chu">Tole xinh nuni</a><p>Hoạ tiết cute, vừa mát vừa xinh.</p></div>
+<div><h3>Khám phá</h3><a href="#san-pham">Mẫu đồ bộ</a><br><a href="#chon-size">Chọn size</a><br><a href="#dat-hang">Đặt hàng</a></div>
+<div id="ct"></div>
+</div></footer>
+
+<div id="bar"><b id="barT"></b><a class="btn" href="#dat-hang">Đặt hàng</a></div>
+<dialog id="pd" aria-label="Chi tiết mẫu"></dialog>
+<dialog id="ok" aria-label="Đặt hàng thành công"></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+{
+/* Dán link Apps Script (kết thúc bằng /exec) vào đây. Để trống thì trang chạy ở chế độ xem thử. */
+const API_URL='https://script.google.com/macros/s/AKfycbxo3K7eCbXoExrLS09Yt2KpbYJ7GvIvrUzhpB6eKgxYNK6dJZxxG-wWgsgZG13vtUk9GQ/exec';
+/* Khi chưa có API_URL: điền số Zalo của shop thì trang soạn sẵn đơn để khách gửi qua Zalo. */
+const ZALO='';
+/* Danh sách mẫu ngày 25/12/2026, dùng khi chưa có API_URL. */
+const SAMPLE={"ok":true,"products":[{"id":"p_bd1chovang","name":"Bộ đùi babydoll chó vàng","code":"BD1-CHOVANG","price":125000,"variants":[{"id":"m","color":"Vàng","size":"M","left":0,"pre":false},{"id":"l","color":"Vàng","size":"L","left":0,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":1,"pre":false}]},{"id":"p_bd1buom","name":"Bộ đùi babydoll bướm","code":"BD1-BUOM","price":125000,"variants":[{"id":"m","color":"Vàng","size":"M","left":0,"pre":false},{"id":"l","color":"Vàng","size":"L","left":0,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1gaumattrang","name":"Bộ đùi babydoll gấu mặt trăng","code":"BD1-GAUMATTRANG","price":125000,"variants":[{"id":"m","color":"Vàng","size":"M","left":0,"pre":false},{"id":"l","color":"Vàng","size":"L","left":0,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1gaunhieumau","name":"Bộ đùi babydoll gấu nhiều màu","code":"BD1-GAUNHIEUMAU","price":125000,"variants":[{"id":"m","color":"Xanh","size":"M","left":0,"pre":false},{"id":"l","color":"Xanh","size":"L","left":0,"pre":false},{"id":"xl","color":"Xanh","size":"XL","left":1,"pre":false}]},{"id":"p_bd1cushin","name":"Bộ đùi babydoll cushin","code":"BD1-CUSHIN","price":125000,"variants":[{"id":"m","color":"Be","size":"M","left":0,"pre":false},{"id":"l","color":"Be","size":"L","left":0,"pre":false},{"id":"xl","color":"Be","size":"XL","left":0,"pre":false}]},{"id":"p_bd1gauhong","name":"Bộ đùi babydoll gấu hồng","code":"BD1-GAUHONG","price":125000,"variants":[{"id":"m","color":"Hồng","size":"M","left":0,"pre":false},{"id":"l","color":"Hồng","size":"L","left":0,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1timhong","name":"Bộ đùi babydoll tim hồng","code":"BD1-TIMHONG","price":125000,"variants":[{"id":"m","color":"Hồng","size":"M","left":1,"pre":false},{"id":"l","color":"Hồng","size":"L","left":1,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1thovang","name":"Bộ đùi babydoll thỏ vàng","code":"BD1-THOVANG","price":125000,"variants":[{"id":"m","color":"Vàng","size":"M","left":0,"pre":false},{"id":"l","color":"Vàng","size":"L","left":0,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1gauxanh","name":"Bộ đùi babydoll gấu xanh","code":"BD1-GAUXANH","price":125000,"variants":[{"id":"m","color":"Xanh","size":"M","left":1,"pre":false},{"id":"l","color":"Xanh","size":"L","left":0,"pre":false},{"id":"xl","color":"Xanh","size":"XL","left":1,"pre":false}]},{"id":"p_bd1hoahong","name":"Bộ đùi babydoll hoa hồng","code":"BD1-HOAHONG","price":125000,"variants":[{"id":"m","color":"Hồng","size":"M","left":1,"pre":false},{"id":"l","color":"Hồng","size":"L","left":0,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":0,"pre":false}]},{"id":"p_bd1gaunau","name":"Bộ đùi babydoll gấu nâu","code":"BD1-GAUNAU","price":125000,"variants":[{"id":"m","color":"Nâu","size":"M","left":0,"pre":false},{"id":"l","color":"Nâu","size":"L","left":0,"pre":false},{"id":"xl","color":"Nâu","size":"XL","left":0,"pre":false}]},{"id":"p_td1hoavang","name":"Bộ dài tay hoa vàng","code":"TD1-HOAVANG","price":165000,"variants":[{"id":"m","color":"Vàng","size":"M","left":1,"pre":false},{"id":"l","color":"Vàng","size":"L","left":1,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":0,"pre":false}]},{"id":"p_td1hoanhivang","name":"Bộ dài tay hoa nhí vàng","code":"TD1-HOANHIVANG","price":165000,"variants":[{"id":"m","color":"Vàng","size":"M","left":1,"pre":false},{"id":"l","color":"Vàng","size":"L","left":1,"pre":false},{"id":"xl","color":"Vàng","size":"XL","left":1,"pre":false}]},{"id":"p_td1hoaxanh","name":"Bộ dài tay hoa xanh","code":"TD1-HOAXANH","price":165000,"variants":[{"id":"m","color":"Xanh","size":"M","left":1,"pre":false},{"id":"l","color":"Xanh","size":"L","left":1,"pre":false},{"id":"xl","color":"Xanh","size":"XL","left":1,"pre":false}]},{"id":"p_td1hoahong","name":"Bộ dài tay hoa hồng","code":"TD1-HOAHONG","price":165000,"variants":[{"id":"m","color":"Hồng","size":"M","left":1,"pre":false},{"id":"l","color":"Hồng","size":"L","left":1,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":1,"pre":false}]},{"id":"p_td1chohong","name":"Bộ dài tay chó hồng","code":"TD1-CHOHONG","price":165000,"variants":[{"id":"m","color":"Hồng","size":"M","left":1,"pre":false},{"id":"l","color":"Hồng","size":"L","left":1,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":1,"pre":false}]},{"id":"p_td1cushin","name":"Bộ dài tay cushin","code":"TD1-CUSHIN","price":165000,"variants":[{"id":"m","color":"Hồng","size":"M","left":1,"pre":false},{"id":"l","color":"Hồng","size":"L","left":1,"pre":false},{"id":"xl","color":"Hồng","size":"XL","left":1,"pre":false}]}],"shop":{"ship":"","freeFrom":""}};
+
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vnd=n=>Math.round(n||0).toLocaleString('vi-VN')+'đ';
+const plain=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const newId=()=>[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const zl=!API_URL&&!!ZALO,demo=!API_URL&&!ZALO;$('#demo').hidden=!demo;
+let P=[],SHOP={},cart=store.get('nuni_cart',{}),kind='',size='',pick={},oid=store.get('nuni_oid','')||newId(),ready=false,sending=false;
+
+/* ---------- hình minh hoạ khi chưa có ảnh thật ---------- */
+const TONE={vang:['#ffe08a','#b8791b'],xanh:['#bfe0ee','#3a7690'],hong:['#ffc9cf','#c44a5c'],nau:['#dfc0a0','#80522f'],be:['#f3e2c4','#93693c']};
+const eyes='<circle cx="-4" cy="0" r="1.5" fill="#4a3a30"/><circle cx="4" cy="0" r="1.5" fill="#4a3a30"/>';
+const M={
+ gau:c=>`<g fill="${c}"><circle cx="-9" cy="-9" r="5"/><circle cx="9" cy="-9" r="5"/><circle r="12"/></g><ellipse cy="5" rx="5" ry="4" fill="#fff"/><circle cy="3.5" r="1.6" fill="#4a3a30"/>${eyes}`,
+ cho:c=>`<circle r="11" fill="#fff"/><g fill="${c}"><ellipse cx="-11" cy="-1" rx="4.5" ry="9"/><ellipse cx="11" cy="-1" rx="4.5" ry="9"/></g><ellipse cy="4" rx="2.6" ry="2" fill="#4a3a30"/>${eyes}`,
+ tho:c=>`<g fill="#fff" stroke="${c}" stroke-width="1.6"><ellipse cx="-5" cy="-14" rx="3.4" ry="9"/><ellipse cx="5" cy="-14" rx="3.4" ry="9"/><circle r="10"/></g><circle cy="4" r="1.6" fill="${c}"/>${eyes}`,
+ meo:c=>`<path d="M-11 -1L-10 -14L-3 -9H3L10 -14L11 -1Z" fill="${c}"/><ellipse rx="12" ry="10" fill="${c}"/><path d="M-3 4Q0 7 3 4" stroke="#4a3a30" fill="none"/>${eyes}`,
+ buom:c=>`<g fill="${c}"><ellipse cx="-7" cy="-5" rx="7" ry="8" transform="rotate(-25 -7 -5)"/><ellipse cx="7" cy="-5" rx="7" ry="8" transform="rotate(25 7 -5)"/><circle cx="-5" cy="7" r="5"/><circle cx="5" cy="7" r="5"/></g><rect x="-1.2" y="-9" width="2.4" height="20" rx="1.2" fill="#4a3a30"/>`,
+ tim:c=>`<path d="M0 11C-18 -2 -9 -14 0 -5C9 -14 18 -2 0 11Z" fill="${c}"/>`,
+ hoa:c=>`<g fill="${c}">${[0,72,144,216,288].map(a=>`<circle cy="-7" r="5" transform="rotate(${a})"/>`).join('')}</g><circle r="4" fill="#fff"/>`,
+ vit:c=>`<circle r="11" fill="#ffd23f"/><ellipse cy="4" rx="5" ry="2.6" fill="${c}"/>${eyes}`,
+ no:c=>`<path d="M0 0L-12 -8V8ZM0 0L12 -8V8Z" fill="${c}"/><circle r="3.4" fill="${c}"/>`};
+let uid=0;
+function art(p,bg=true){
+ const n=plain(p.name).replace(/babydoll/,''),long=/dai/.test(n),t=TONE[plain(p.variants[0]?.color)]||TONE.hong,u='a'+(++uid);
+ const m=M[/cushin|kitty|meo/.test(n)?'meo':/cho /.test(n+' ')?'cho':/gau/.test(n)?'gau':/tho/.test(n)?'tho':/buom/.test(n)?'buom':/tim/.test(n)?'tim':/vit/.test(n)?'vit':/ no/.test(n)?'no':'hoa'](t[1]);
+ const s=/nhi/.test(n)?.5:.78,f=`fill="url(#${u})" stroke="${t[1]}" stroke-width="2.5" stroke-linejoin="round"`,l=`fill="none" stroke="${t[1]}" stroke-width="2" stroke-linecap="round"`;
+ const step=s<.6?30:46,h=step/2;
+ return `<svg viewBox="${bg?'0 0 300 324':'50 6 200 300'}" aria-hidden="true"><defs><pattern id="${u}" width="${step}" height="${step}" patternUnits="userSpaceOnUse"><rect width="${step}" height="${step}" fill="${t[0]}"/><g transform="translate(${h/1.6} ${h/1.6}) scale(${s*.8})">${m}</g><g transform="translate(${h*1.55} ${h*1.6}) scale(${s*.8}) rotate(14)">${m}</g></pattern></defs>${bg?`<rect width="300" height="324" fill="${long?'#e3f0e8':'#fdeade'}"/>`:''}`
+ +(long?`<path d="M112 158H188L200 298H158L150 200L142 298H100Z" ${f}/><path d="M118 24Q150 44 182 24L208 38L236 148L210 156L194 92V170H106V92L90 156L64 148L92 38Z" ${f}/><path d="M150 38V170M126 27L150 58L174 27" ${l}/><g fill="#fff" stroke="${t[1]}">${[76,100,124,148].map(y=>`<circle cx="150" cy="${y}" r="3.4"/>`).join('')}</g>`
+ :`<path d="M102 204H198L212 286H157L150 244L143 286H88Z" ${f}/><path d="M122 22V60M178 22V60" ${l} stroke-width="6"/><path d="M112 56Q150 78 188 56L194 104H106Z" ${f}/><path d="M106 104H194L222 192Q210 202 199 192Q187 202 175 192Q162 202 150 192Q138 202 125 192Q113 202 101 192Q90 202 78 192Z" ${f}/><path d="M106 104H194M126 112L118 150M150 112V146M174 112L182 150" ${l}/><g transform="translate(150 72) scale(1.1)"><path d="M0 0L-13 -8V8ZM0 0L13 -8V8Z" fill="${t[1]}"/><circle r="4" fill="${t[1]}"/></g>`)+'</svg>';
+}
+/* Ảnh thật: đặt file anh/<MÃ GỐC>.jpg cạnh trang này, web tự thay hình minh hoạ. */
+const photos={};
+function pic(p,tag=true){return photos[p.id]?`<img src="${esc(photos[p.id])}" alt="${esc(p.name)}" loading="lazy">`:art(p)+(tag?'<small>Hình minh hoạ</small>':'')}
+function findPhotos(){for(const p of P){if(!p.code||photos[p.id])continue;const i=new Image(),u='anh/'+encodeURIComponent(p.code)+'.jpg';i.onload=()=>{photos[p.id]=u;clearTimeout(findPhotos.t);findPhotos.t=setTimeout(()=>{drawList();drawCart()},150)};i.src=u}}
+
+/* ---------- mẫu ---------- */
+const left=p=>p.variants.reduce((a,v)=>a+v.left,0);
+const isLong=p=>/dai/.test(plain(p.name));
+const find=k=>{const i=k.lastIndexOf('|'),p=P.find(p=>p.id===k.slice(0,i));return {p,v:p?.variants.find(v=>v.id===k.slice(i+1))}};
+const vname=(p,v)=>(new Set(p.variants.map(x=>x.color)).size>1&&v.color?v.color+' ':'')+(v.size||'Freesize');
+function sizes(p){return `<div class="sz" role="group" aria-label="Chọn size">${p.variants.map(v=>`<button type="button" data-pick="${esc(p.id)}" data-v="${esc(v.id)}" aria-pressed="${pick[p.id]===v.id}"${v.left?'':' disabled aria-label="'+esc(vname(p,v))+' đã hết"'}>${esc(vname(p,v))}</button>`).join('')}</div>`}
+const stockTxt=p=>{const v=p.variants.find(v=>v.id===pick[p.id]);return v?.pre?'Mẫu đặt trước, em báo ngày có hàng khi xác nhận':v&&v.left===1?'Size này còn 1 bộ':''};
+function drawTools(){
+ const b=(a,cur,at)=>a.map(([v,t])=>`<button type="button" data-${at}="${esc(v)}" aria-pressed="${cur===v}">${esc(t)}</button>`).join('');
+ $('#fk').innerHTML=b([['','Tất cả'],['dui','Bộ đùi'],['dai','Bộ dài tay']],kind,'k');
+ const ss=[...new Set(P.flatMap(p=>p.variants.map(v=>v.size)).filter(Boolean))];
+ $('#fs').innerHTML=b([['','Mọi size'],...ss.map(s=>[s,'Còn size '+s])],size,'s');
+}
+function drawList(){
+ const L=P.filter(p=>(!kind||(kind==='dai')===isLong(p))&&(!size||p.variants.some(v=>v.size===size&&v.left))).sort((a,b)=>(left(b)>0)-(left(a)>0)||b.price-a.price||a.name.localeCompare(b.name,'vi'));
+ $('#list').innerHTML=L.length?L.map(p=>{const o=!left(p);return `<article class="card${o?' out':''}"><button class="pic" type="button" data-open="${esc(p.id)}" aria-label="Xem ${esc(p.name)}">${pic(p)}</button><h3>${esc(p.name)}</h3><div class="price">${vnd(p.price)}</div>${sizes(p)}<button class="btn" type="button" data-add="${esc(p.id)}"${o?' disabled':''}>${o?'Tạm hết hàng':'Thêm vào giỏ'}</button></article>`}).join(''):'<p class="empty">Chưa có mẫu hợp với lựa chọn này, chị thử bỏ bớt bộ lọc nhé.</p>';
+}
+function drawRope(){
+ const a=P.filter(p=>left(p)),lg=a.filter(isLong),sh=a.filter(p=>!isLong(p)),out=[];
+ for(let i=0;out.length<5&&i<5;i++){if(sh[i])out.push(sh[i]);if(lg[i])out.push(lg[i])}
+ $('#rope').innerHTML=out.slice(0,5).map(p=>`<button type="button" data-open="${esc(p.id)}" aria-label="Xem ${esc(p.name)}">${art(p,false)}</button>`).join('');
+}
+function openP(id){
+ const p=P.find(p=>p.id===id);if(!p)return;const o=!left(p);
+ $('#pd').dataset.id=id;
+ $('#pd').innerHTML=`<button class="x" type="button" data-close aria-label="Đóng">×</button><div class="in"><div class="pic">${pic(p)}</div><div class="tx"><h3>${esc(p.name)}</h3><div class="price">${vnd(p.price)} / bộ</div><p>${isLong(p)?'Bộ áo dài tay, quần dài.':'Bộ áo babydoll, quần đùi.'} Vải tole nhẹ, ít rút, mặc ở nhà hay chạy ra ngoài đều được.</p><div><b>Chọn size</b>${sizes(p)}</div><p class="fine" style="margin:0">${esc(o?'Mẫu này đang hết, chị xem mẫu khác giúp em nhé.':stockTxt(p)||'Chưa chắc size? Chị ghi chiều cao, cân nặng khi đặt, em tư vấn lại trước khi gửi.')}</p><button class="btn" type="button" data-add="${esc(p.id)}"${o?' disabled':''}>${o?'Tạm hết hàng':'Thêm vào giỏ'}</button></div></div>`;
+ if(!$('#pd').open)$('#pd').showModal();
+}
+function add(id){
+ const p=P.find(p=>p.id===id);if(!p)return;const a=p.variants.filter(v=>v.left);
+ if(a.length===1)pick[id]=a[0].id;
+ const v=a.find(v=>v.id===pick[id]);
+ if(!v)return toast('Chị chọn size giúp em nhé');
+ const k=id+'|'+v.id,q=cart[k]||0;
+ if(q>=v.left)return toast('Size này chỉ còn '+v.left+' bộ, đã có trong giỏ');
+ cart[k]=q+1;saveCart();toast('Đã thêm '+p.name+' size '+vname(p,v));if($('#pd').open)$('#pd').close();drawList();
+}
+
+/* ---------- giỏ hàng ---------- */
+function saveCart(){oid=newId();store.set('nuni_oid',oid);store.set('nuni_cart',cart);drawCart()}
+function calc(){let q=0,s=0;for(const [k,n] of Object.entries(cart)){const {p,v}=find(k);if(v){q+=n;s+=n*p.price}}const f=+SHOP.freeFrom||0,free=f>0&&q>=f,ship=free?0:SHOP.ship===''||SHOP.ship==null?null:+SHOP.ship;return {q,s,ship,f,t:s+(ship||0)}}
+function trim(){let ch=false;for(const k of Object.keys(cart)){const {v}=find(k);const m=v?Math.min(v.left,cart[k]):0;if(m!==cart[k]){ch=true;if(m)cart[k]=m;else delete cart[k]}}if(ch)saveCart();return ch}
+const shipTxt=s=>s===null?'Shop báo khi xác nhận':s===0?'Miễn phí':vnd(s);
+function drawCart(){
+ const c=calc(),E=Object.entries(cart).filter(([k])=>find(k).v);
+ $('#cnt').textContent=c.q;$('#cc').textContent=c.q?`Giỏ hàng (${c.q} bộ)`:'Giỏ hàng';$('#clr').hidden=!c.q;
+ $('#bar').classList.toggle('on',c.q>0&&!nearForm);$('#barT').textContent=`${c.q} bộ, ${vnd(c.s)}`;
+ $('#cart').innerHTML=E.length?E.map(([k,n])=>{const {p,v}=find(k);return `<div class="li">${pic(p,false)}<div><b>${esc(p.name)}</b><div>Size ${esc(vname(p,v))}, ${vnd(p.price)}</div></div><div class="qty"><button type="button" data-q="-1" data-key="${esc(k)}" aria-label="Bớt 1">−</button><b>${n}</b><button type="button" data-q="1" data-key="${esc(k)}" aria-label="Thêm 1"${n>=v.left?' disabled':''}>+</button></div></div>`}).join(''):'<p class="empty">Chưa có mẫu nào trong giỏ. <a href="#san-pham">Chọn mẫu</a></p>';
+ $('#sum').innerHTML=c.q?`<dt>Tạm tính</dt><dd>${vnd(c.s)}</dd><dt>Phí giao hàng</dt><dd>${shipTxt(c.ship)}</dd>${c.f&&c.q<c.f?`<dt style="grid-column:1/-1;color:var(--deep);font-weight:700">Thêm ${c.f-c.q} bộ nữa là được miễn phí giao hàng</dt>`:''}<dt class="t">Tổng cộng</dt><dd class="t">${vnd(c.t)}</dd>`:'';
+ $('#go').disabled=!ready||sending;
+}
+let nearForm=false;
+new IntersectionObserver(e=>{nearForm=e[0].isIntersecting;drawCart()}).observe($('#dat-hang'));
+
+/* ---------- thông tin shop ---------- */
+const web=u=>/^https:\/\//.test(u||'')?u:'';
+const tel=s=>String(s||'').replace(/[^\d+]/g,'');
+function drawShop(){
+ const s=SHOP,z=tel(s.zalo);
+ $('#ckTxt').textContent=zl?'Em gửi số tài khoản qua Zalo':s.bankAcc?'Hiện mã QR và số tài khoản sau khi đặt':'Em gửi số tài khoản khi gọi xác nhận';
+ const pol=[['Giao hàng',s.giaoHang],['Đổi trả',s.doiTra]].filter(x=>x[1]);
+ if(pol.length)pol.push(['Thông tin của chị','Shop chỉ dùng tên, số điện thoại và địa chỉ để xác nhận và giao đơn. Muốn xoá thông tin, chị nhắn shop là được.']);
+ $('#chinh-sach').hidden=!pol.length;
+ $('#pol').innerHTML=pol.map(([t,x])=>`<div><h3>${t}</h3><p>${esc(x)}</p></div>`).join('');
+ const L=[s.phone&&`<a href="tel:${esc(tel(s.phone))}">Điện thoại: ${esc(s.phone)}</a>`,z&&`<a href="https://zalo.me/${esc(z)}" target="_blank" rel="noopener">Zalo: ${esc(s.zalo)}</a>`,s.email&&`<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`,web(s.fb)&&`<a href="${esc(web(s.fb))}" target="_blank" rel="noopener">Facebook</a>`,web(s.tiktok)&&`<a href="${esc(web(s.tiktok))}" target="_blank" rel="noopener">TikTok</a>`,s.owner&&'Chủ shop: '+esc(s.owner),s.address&&'Địa chỉ: '+esc(s.address)].filter(Boolean);
+ $('#ct').innerHTML='<h3>Liên hệ</h3>'+(L.join('<br>')||(demo?'Số Zalo, Facebook, địa chỉ shop sẽ hiện ở đây':'Chị đặt hàng trên web, em gọi lại xác nhận'));
+}
+
+/* ---------- đặt hàng ---------- */
+async function post(b){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),30000);
+ try{const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(b),signal:c.signal});return await r.json()}finally{clearTimeout(t)}
+}
+const F=['name','phone','address','body','note'];
+function err(f,m){const e=$('#'+f),l=e.closest('label');l.classList.toggle('bad',!!m);l.querySelector('em').textContent=m||'';e.setAttribute('aria-invalid',!!m)}
+function check(){
+ const v=f=>$('#'+f).value.trim(),ph=v('phone').replace(/[^\d+]/g,'').replace(/^\+?84/,'0');
+ const E={name:v('name').length<2?'Chị điền họ tên giúp em':'',phone:/^0\d{9}$/.test(ph)?'':'Số điện thoại gồm 10 số, bắt đầu bằng 0',address:v('address').length<10?'Chị ghi rõ số nhà, đường, phường/xã, tỉnh/thành':''};
+ for(const f in E)err(f,E[f]);const b=Object.keys(E).find(f=>E[f]);if(b)$('#'+b).focus();return !b;
+}
+for(const f of F)$('#'+f).addEventListener('input',()=>err(f,''));
+$('#fm').onsubmit=async e=>{
+ e.preventDefault();const msg=$('#msg');msg.textContent='';if(sending)return;
+ const c=calc();if(!c.q){msg.textContent='Giỏ hàng đang trống, chị chọn mẫu trước nhé.';return}
+ if(!check())return;
+ const d=new FormData(e.target),b={a:'order',id:oid,pay:d.get('pay'),website:d.get('website'),items:Object.entries(cart).map(([k,q])=>{const {p,v}=find(k);return {p:p.id,v:v.id,q}})};
+ for(const f of F)b[f]=$('#'+f).value.trim();
+ sending=true;$('#go').disabled=true;$('#go').textContent='Đang gửi đơn…';
+ try{
+  if(zl){viaZalo(b,c);sending=false;$('#go').textContent='Xác nhận đặt hàng';drawCart();return}
+  const r=demo?{ok:true,code:'NUNI-XEMTHU',sub:c.s,ship:c.ship,total:c.t,pay:b.pay}:await post(b);
+  if(r.ok){const id=oid;cart={};saveCart();pick={};e.target.reset();done(r,id);load()}
+  else{if(r.field&&F.includes(r.field)){err(r.field,r.msg);$('#'+r.field).focus()}else msg.textContent=r.msg||'Chưa gửi được đơn, chị thử lại nhé.';if(r.stale)await load()}
+ }catch{msg.textContent='Mạng đang chậm nên em chưa nhận được phản hồi. Chị bấm đặt lại nhé, đơn sẽ không bị trùng.'}
+ sending=false;$('#go').textContent='Xác nhận đặt hàng';drawCart();
+};
+function viaZalo(b,c){
+ const d=new Date(),code='NUNI'+[d.getDate(),d.getMonth()+1].map(n=>String(n).padStart(2,'0')).join('')+oid.slice(0,3).toUpperCase();
+ const T=['Em ơi, chị đặt hàng trên web nha. Mã đơn '+code,...b.items.map(l=>{const {p,v}=find(l.p+'|'+l.v);return `- ${l.q} x ${p.name}, size ${vname(p,v)}: ${vnd(l.q*p.price)}`}),'Tạm tính: '+vnd(c.s)+(c.ship===null?' (chưa gồm ship)':', ship '+shipTxt(c.ship)+', tổng '+vnd(c.t)),'Thanh toán: '+(b.pay==='ck'?'chuyển khoản':'trả khi nhận hàng'),'Tên: '+b.name,'SĐT: '+b.phone,'Địa chỉ: '+b.address,b.body&&'Chiều cao, cân nặng: '+b.body,b.note&&'Ghi chú: '+b.note].filter(Boolean).join('\n');
+ $('#ok').innerHTML=`<div class="in"><h2>Còn một bước nữa thôi</h2><p>Chị bấm nút bên dưới, đơn được sao chép sẵn. Zalo mở ra thì chị <b>dán vào khung chat và gửi</b> giúp em.</p><label class="f" style="margin:0">Nội dung đơn<textarea id="otx" rows="9" readonly>${esc(T)}</textarea></label><a class="btn" id="zgo" href="https://zalo.me/${esc(tel(ZALO))}" target="_blank" rel="noopener">Sao chép đơn và mở Zalo</a><p class="fine" style="margin:0">Zalo không mở? Chị nhắn hoặc gọi ${esc(ZALO)}. Shop chỉ nhận được đơn sau khi chị gửi tin nhắn.</p><button class="link" type="button" data-close>Quay lại sửa đơn</button></div>`;
+ $('#ok').showModal();
+ $('#zgo').onclick=()=>{const x=$('#otx');const old=()=>{x.focus();x.select();try{return document.execCommand('copy')}catch{return false}};const said=o=>toast(o?'Đã sao chép đơn, chị dán vào Zalo nhé':'Chị giữ vào ô nội dung để sao chép nhé');if(navigator.clipboard?.writeText)navigator.clipboard.writeText(T).then(()=>said(true),()=>said(old()));else said(old())};
+}
+function done(r,id){
+ const s=SHOP,ck=r.pay==='ck',bank=ck&&s.bankAcc;
+ const qr=bank&&s.bankCode&&r.ship!==null?`https://img.vietqr.io/image/${encodeURIComponent(s.bankCode)}-${encodeURIComponent(s.bankAcc)}-compact2.png?amount=${Math.round(r.total)}&addInfo=${encodeURIComponent(r.code)}&accountName=${encodeURIComponent(s.bankName||'')}`:'';
+ $('#ok').innerHTML=`<div class="in"><h2>${demo?'Đặt thử thành công':'Em nhận đơn rồi nha chị'}</h2><p>${demo?'Đây là bản xem thử nên đơn chưa được gửi. Trên bản chạy thật, đơn sẽ vào Sổ kho.':'Em sẽ gọi hoặc nhắn chị để chốt size và phí ship trước khi gửi hàng.'}</p><div class="code">${esc(r.code)}</div><dl style="margin:0"><dt>Tiền hàng</dt><dd>${vnd(r.sub)}</dd><dt>Phí giao hàng</dt><dd>${shipTxt(r.ship)}</dd><dt class="t">Tổng cộng</dt><dd class="t">${vnd(r.total)}</dd><dt>Thanh toán</dt><dd>${ck?'Chuyển khoản':'Trả khi nhận hàng'}</dd></dl>`
+ +(ck&&!bank?'<p>Em sẽ gửi số tài khoản khi gọi xác nhận, chị chưa cần chuyển tiền lúc này.</p>':'')
+ +(bank&&r.ship===null?'<p>Chị chờ em báo phí ship rồi hãy chuyển khoản một lần nhé.</p>':'')
+ +(bank?`${qr?`<img src="${esc(qr)}" alt="Mã QR chuyển khoản" onerror="this.remove()">`:''}<p><b>${esc(s.bankCode)} ${esc(s.bankAcc)}</b><br>${esc(s.bankName)}<br>Nội dung chuyển khoản: <b>${esc(r.code)}</b></p>`:'')
+ +`<div class="dlrow">${bank&&r.ship!==null?'<button class="btn" type="button" id="paid">Đã chuyển khoản</button>':''}<button class="btn${bank&&r.ship!==null?' alt':''}" type="button" data-close>Xong</button>${demo?'':'<button class="link" type="button" id="cxl">Huỷ đơn này</button>'}</div></div>`;
+ $('#ok').showModal();
+ const act=(b,a,t)=>b&&(b.onclick=async()=>{if(a==='cancel'&&!b.dataset.sure){b.dataset.sure=1;b.textContent='Bấm lần nữa để huỷ đơn';return}b.disabled=true;try{const x=await post({a,id});if(!x.ok)throw x;$('#ok').close();toast(t)}catch(x){b.disabled=false;toast(x.msg||'Chưa gửi được, chị thử lại nhé')}});
+ act($('#paid'),'paid','Cảm ơn chị, em kiểm tra rồi báo lại nhé');act($('#cxl'),'cancel','Đã huỷ đơn');
+}
+
+/* ---------- chung ---------- */
+function toast(m){const t=$('#toast');(document.querySelector('dialog[open]')||document.body).append(t);t.textContent=m;requestAnimationFrame(()=>t.classList.add('on'));clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)}
+document.addEventListener('click',e=>{
+ if(e.target.tagName==='DIALOG'&&e.target.id==='pd')return e.target.close();
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('close' in d)b.closest('dialog').close();
+ else if(d.open)openP(d.open);
+ else if(d.pick){pick[d.pick]=d.v;for(const x of document.querySelectorAll('[data-pick]'))if(x.dataset.pick===d.pick)x.setAttribute('aria-pressed',x.dataset.v===d.v);if($('#pd').open){openP(d.pick);[...$('#pd').querySelectorAll('[data-v]')].find(x=>x.dataset.v===d.v)?.focus()}}
+ else if(d.add)add(d.add);
+ else if('k' in d){kind=d.k;drawTools();drawList()}
+ else if('s' in d){size=d.s;drawTools();drawList()}
+ else if(d.q){const n=(cart[d.key]||0)+ +d.q;if(n>0)cart[d.key]=n;else delete cart[d.key];saveCart()}
+ else if(b.id==='clr'){cart={};saveCart()}
+});
+async function load(){
+ let r;
+ if(!API_URL)r={...SAMPLE,shop:{...SAMPLE.shop,...(zl?{zalo:ZALO,phone:ZALO}:{})}};else try{r=await (await fetch(API_URL)).json();if(!r.ok)throw 0}catch{if(!ready)$('#list').innerHTML='<p class="empty">Chưa tải được mẫu. <button type="button" onclick="location.reload()">Tải lại</button></p>';return}
+ const first=!ready;P=r.products;SHOP=r.shop||{};ready=true;
+ const ch=trim();drawTools();drawList();if(first)drawRope();drawShop();drawCart();findPhotos();
+ if(ch&&!first)toast('Giỏ hàng đã cập nhật theo số lượng còn lại');
+}
+drawCart();load();
+}
+</script>
+</body>
+</html>
