@@ -47,8 +47,11 @@ header .w{display:flex;align-items:center;gap:24px;min-height:68px}
 #bph button{padding:0;border:0;border-radius:0;height:270px;overflow:hidden;background:none}
 #bph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .why{background:#fff;border-bottom:1px solid var(--line)}
-.why ul{list-style:none;margin-block:0;padding-block:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.why li{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute);line-height:1.35}.why svg{color:var(--cta);width:26px;height:26px}.why b{display:block;font-size:15px;color:var(--ink)}
+.why ul{list-style:none;margin-block:0;padding-block:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.why li{display:flex;gap:12px;align-items:center;justify-content:center;padding:12px 16px;border-radius:14px;background:var(--b);color:var(--c)}
+.why li:nth-child(1){--b:#fde3dd;--c:#a83d30}.why li:nth-child(2){--b:#e0f1e7;--c:#23664a}.why li:nth-child(3){--b:#fdf0cb;--c:#7a5200}
+.why svg{flex:none;width:42px;height:42px;padding:9px;border-radius:50%;background:var(--c);color:#fff}
+.why b{font:700 19px/1.2 'Baloo 2',sans-serif}.why i{font-style:normal}
 .lay{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;padding-block:20px 32px;align-items:start}
 #fil{display:grid;gap:12px;position:sticky;top:84px}
 #fil>div{background:#fff;border-radius:10px;padding:14px;box-shadow:0 1px 2px #33281f14}
@@ -132,7 +135,7 @@ dialog::backdrop{background:#33281f80}
  .sr{flex:1 0 100%;order:3;margin-top:6px;max-width:none}.co .sr{display:none}
  .ban .w{grid-template-columns:minmax(0,1fr) 42%;gap:12px}.ban .t{padding-block:16px}.ban h1{font-size:30px}.ban p{font-size:15px}.ban .btn{display:none}
  #bph{grid-template-columns:1fr;height:190px}#bph button{height:190px}#bph button:nth-child(n+2){display:none}
- .why ul{grid-template-columns:1fr 1fr;gap:10px}.why span span{display:none}
+ .why ul{gap:8px;padding-block:12px}.why li{flex-direction:column;gap:6px;padding:10px 4px;text-align:center}.why svg{width:36px;height:36px;padding:8px}.why b{font-size:17px}.why i{display:block;font-size:14px}
  .lay{grid-template-columns:minmax(0,1fr);gap:10px;padding-block:12px 20px}
  #fil{position:static;gap:8px}#fil>div{background:none;box-shadow:none;padding:0;border-radius:0}#fil h3{display:none}
  .seg{display:flex;gap:6px;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.seg button{flex:none;background:#fff;border:1px solid var(--line);border-radius:22px;padding:0 14px;gap:6px}.seg button[aria-pressed=true]{border-color:var(--cta)}
@@ -162,10 +165,9 @@ dialog::backdrop{background:#33281f80}
 <div class="shop" id="trang-chu">
 <div class="ban"><div class="w"><div class="t"><h1><span style="display:inline-block">Ngắm là cưng,</span> <span style="display:inline-block">mặc là ưng</span></h1><p>Shop có tâm, đồ thì xinh. Khác ảnh đổi liền, cứ nhắn đừng phiền.</p><a class="btn" href="#san-pham">Xem mẫu còn hàng</a></div><div id="bph"></div></div></div>
 <div class="why"><ul class="w">
-<li><svg class="i" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3"/></svg><span><b>Mát và nhẹ</b><span>Vải tole thoáng, dễ chịu cả ngày</span></span></li>
-<li><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Ít rút, bền</b><span>Giặt mặc thường ngày vẫn ổn</span></span></li>
-<li><svg class="i" viewBox="0 0 24 24"><path d="M4 8h16v8H4zM8 8v3M12 8v4M16 8v3"/></svg><span><b>Tư vấn size kỹ</b><span>Xem chiều cao, cân nặng rồi mới gửi</span></span></li>
-<li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span><b>Trả tiền khi nhận</b><span>Hoặc chuyển khoản, tuỳ chị</span></span></li>
+<li><svg class="i" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.4 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><b>Xinh yêu <i>thoải mái</i></b></li>
+<li><svg class="i" viewBox="0 0 24 24"><path d="M4 9h14l-4-4M20 15H6l4 4"/></svg><b>Đổi 1-1 <i>trong 7 ngày</i></b></li>
+<li><svg class="i" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8z"/><circle cx="7" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg><b>Freeship <i id="fs">từ 500k</i></b></li>
 </ul></div>
 
 <main class="w">
@@ -302,7 +304,7 @@ function add(id,buy){
 
 /* ---------- giỏ hàng ---------- */
 function saveCart(){oid=newId();store.set('nuni_oid',oid);store.set('nuni_cart',cart);drawCart()}
-function calc(){let q=0,s=0;for(const [k,n] of Object.entries(cart)){const {p,v}=find(k);if(v){q+=n;s+=n*p.price}}const f=+SHOP.freeFrom||0,free=f>0&&q>=f,ship=free?0:SHOP.ship===''||SHOP.ship==null?null:+SHOP.ship;return {q,s,ship,f,t:s+(ship||0)}}
+function calc(){let q=0,s=0;for(const [k,n] of Object.entries(cart)){const {p,v}=find(k);if(v){q+=n;s+=n*p.price}}const f=+SHOP.freeFrom||500000,tien=f>=1000,free=(tien?s:q)>=f,ship=free?0:SHOP.ship===''||SHOP.ship==null?null:+SHOP.ship;return {q,s,ship,con:free?'':tien?vnd(f-s):f-q+' bộ',t:s+(ship||0)}}
 function trim(){let ch=false;for(const k of Object.keys(cart)){const {v}=find(k);const m=v?Math.min(v.left,cart[k]):0;if(m!==cart[k]){ch=true;if(m)cart[k]=m;else delete cart[k]}}if(ch)saveCart();return ch}
 const shipTxt=s=>s===null?'Shop báo khi xác nhận':s===0?'Miễn phí':vnd(s);
 function drawCart(){
@@ -310,7 +312,7 @@ function drawCart(){
  $('#cnt').textContent=c.q;$('#cc').textContent=c.q?`Giỏ hàng (${c.q} bộ)`:'Giỏ hàng';$('#clr').hidden=!c.q;
  $('#cnt2').textContent=c.q;$('#cnt2').hidden=!c.q;$('#fm').hidden=!c.q;
  $('#cart').innerHTML=E.length?E.map(([k,n])=>{const {p,v}=find(k);return `<div class="li">${pic(p,false)}<div><b>${esc(p.name)}</b><span>Size ${esc(vname(p,v))}, ${vnd(p.price)}</span></div><div class="qty"><button type="button" data-q="-1" data-key="${esc(k)}" aria-label="Bớt 1">−</button><b>${n}</b><button type="button" data-q="1" data-key="${esc(k)}" aria-label="Thêm 1"${n>=v.left?' disabled':''}>+</button></div></div>`}).join(''):'<p class="empty">Giỏ hàng đang trống.<br><a class="btn" href="#san-pham" style="margin-top:12px">Chọn mẫu</a></p>';
- $('#sum').innerHTML=c.q?`<dt>Tạm tính</dt><dd>${vnd(c.s)}</dd><dt>Phí giao hàng</dt><dd>${shipTxt(c.ship)}</dd>${c.f&&c.q<c.f?`<dt style="grid-column:1/-1;color:var(--deep);font-weight:700">Thêm ${c.f-c.q} bộ nữa là được miễn phí giao hàng</dt>`:''}<dt class="t">Tổng cộng</dt><dd class="t">${vnd(c.t)}</dd>`:'';
+ $('#sum').innerHTML=c.q?`<dt>Tạm tính</dt><dd>${vnd(c.s)}</dd><dt>Phí giao hàng</dt><dd>${shipTxt(c.ship)}</dd>${c.con?`<dt style="grid-column:1/-1;color:var(--deep);font-weight:700">Thêm ${c.con} nữa là được freeship</dt>`:''}<dt class="t">Tổng cộng</dt><dd class="t">${vnd(c.t)}</dd>`:'';
  $('#go').disabled=!ready||sending;
 }
 function view(){
@@ -328,7 +330,7 @@ $('#instock').onchange=()=>{ins=$('#instock').checked;drawList()};
 const web=u=>/^https:\/\//.test(u||'')?u:'';
 const tel=s=>String(s||'').replace(/[^\d+]/g,'');
 function drawShop(){
- const s=SHOP,z=tel(s.zalo);
+ const s=SHOP,z=tel(s.zalo),ff=+s.freeFrom||500000;$('#fs').textContent='từ '+(ff<1000?ff+' bộ':ff%1000?vnd(ff):ff/1000+'k');
  $('#tlc').innerHTML=s.phone||z?`Đặt hàng, tư vấn: <a href="${s.phone?'tel:'+esc(tel(s.phone)):'https://zalo.me/'+esc(z)}"><b>${esc(s.phone||s.zalo)}</b></a>`:'Đặt hàng không cần tài khoản';
  $('#ckTxt').textContent=zl?'Em gửi số tài khoản qua Zalo':s.bankAcc?'Hiện mã QR và số tài khoản sau khi đặt':'Em gửi số tài khoản khi gọi xác nhận';
  const pol=[['Giao hàng',s.giaoHang],['Đổi trả',s.doiTra]].filter(x=>x[1]);
